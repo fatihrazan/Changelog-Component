@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Quicksand", sans-serif;
+    font-weight: bolder;
+}
+header{
+    text-align: center;
+    align-items: center;
+    line-height: 2.5em;
+    font-size: larger;
+    margin-top: 50px;
+}
+
+.timeline{
+    position: relative;
+    margin: 50px auto;
+    max-width: 600px;
+}
+
+.timeline-item{
+    position: relative;
+    margin: 5px 0;
+}
+
+.timeline::before{
+    content: '';
+    position: absolute;
+    width: 4px;
+    height: 100%;
+    background: black;
+    left: 65%;
+    transform: translateX(-65%);
+}
+
+.timeline-content{
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;   
+}
+
+.content{
+    width: 60%;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.date{
+    color: gainsboro;
+    padding: 15px;
+}
+
+.timeline-item::before{
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: 65.4%;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: black;
+    transform: translateX(-65.4%);
+}
